@@ -562,7 +562,7 @@ let expatMode='none', pensionUnit='pct', unionUnit='pct', cmpUniUnit={a:'pct',b:
 
 const BANDS=[[22000,0],[32000,.20],[42000,.25],[72000,.30],[Infinity,.35]];
 const SI_RATE=.088, SI_CAP=68904, GESY_RATE=.0265, GESY_CAP=180000;
-const EMP_SI=.088, EMP_GESY=.029, EMP_OTHER=.037;
+const EMP_SI=.088, EMP_GESY=.029, EMP_OTHER=.017, EMP_COHESION=.02;
 const EXPAT_50_THRESHOLD=55000;   // 50% relief: salary must exceed this
 const EXPAT_20_CAP=8550;          // 20% relief: exemption capped at this per year
 const PENSION_DED_CAP=.10;        // pension/provident: deductible only up to 10% of pay
@@ -725,7 +725,7 @@ function renderSingle(){
   window.LR={gross:r.gross,tax:r.tax,si:r.si,gesy:r.gesy,pension:r.pension,union:r.union,net:r.net};
 
   // employer
-  const eSI=Math.min(r.gross,SI_CAP)*EMP_SI, eG=r.gross*EMP_GESY, eO=Math.min(r.gross,SI_CAP)*EMP_OTHER;
+  const eSI=Math.min(r.gross,SI_CAP)*EMP_SI, eG=Math.min(r.gross,GESY_CAP)*EMP_GESY, eO=Math.min(r.gross,SI_CAP)*EMP_OTHER+r.gross*EMP_COHESION;
   $('rEmpSI').textContent=eur(eSI);
   $('rEmpGesy').textContent=eur(eG);
   $('rEmpOther').textContent=eur(eO);

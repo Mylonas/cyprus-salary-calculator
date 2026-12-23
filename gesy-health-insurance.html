@@ -46,14 +46,14 @@
   <h2 data-i="h2rates">GESY contribution rates (2026)</h2>
   <table class="rates">
     <tr><th data-i="thCategory">Category</th><th data-i="thRate">Rate</th><th data-i="thBase">Charged on</th></tr>
-    <tr><td data-i="rEmp">Employee</td><td>2.65%</td><td data-i="rEmpBase">Gross earnings (no cap)</td></tr>
-    <tr><td data-i="rEr">Employer</td><td>2.90%</td><td data-i="rErBase">Gross earnings (no cap)</td></tr>
-    <tr><td data-i="rSelf">Self-employed</td><td>4.00%</td><td data-i="rSelfBase">Income (no cap)</td></tr>
+    <tr><td data-i="rEmp">Employee</td><td>2.65%</td><td data-i="rEmpBase">Gross earnings (up to €180,000 a year)</td></tr>
+    <tr><td data-i="rEr">Employer</td><td>2.90%</td><td data-i="rErBase">Gross earnings (up to €180,000 a year)</td></tr>
+    <tr><td data-i="rSelf">Self-employed</td><td>4.00%</td><td data-i="rSelfBase">Income (up to €180,000 a year)</td></tr>
     <tr><td data-i="rPen">Pensioner</td><td>2.65%</td><td data-i="rPenBase">Pension income</td></tr>
     <tr><td data-i="rIncome">Income earners (rent, dividends, interest)</td><td>2.65%</td><td data-i="rIncBase">Relevant income</td></tr>
     <tr><td data-i="rState">State</td><td>4.70%</td><td data-i="rStateBase">Emoluments of employees</td></tr>
   </table>
-  <p data-i="prates">Unlike Social Insurance, GESY contributions have <strong>no earnings cap</strong> — they are charged on your entire gross income. For an employee earning €3,000 per month, the GESY deduction is €79.50 per month. Your employer pays an additional €87 on top. These contributions are deducted automatically through payroll.</p>
+  <p data-i="prates">Unlike Social Insurance, GESY contributions are capped only at <strong>€180,000 a year</strong> — below that they are charged on your entire gross income. For an employee earning €3,000 per month, the GESY deduction is €79.50 per month. Your employer pays an additional €87 on top. These contributions are deducted automatically through payroll.</p>
 
   <h2 data-i="h2covers">What GESY covers</h2>
   <p data-i="pcovers">The package is comprehensive and includes:</p>
@@ -130,18 +130,18 @@ window.T = {
   thRate:{en:"Rate",el:"Συντελεστής",ru:"Ставка"},
   thBase:{en:"Charged on",el:"Επί",ru:"Начисляется на"},
   rEmp:{en:"Employee",el:"Εργαζόμενος",ru:"Работник"},
-  rEmpBase:{en:"Gross earnings (no cap)",el:"Μικτές αποδοχές (χωρίς ανώτατο όριο)",ru:"Валовой доход (без потолка)"},
+  rEmpBase:{en:"Gross earnings (up to €180,000 a year)",el:"Μικτές αποδοχές (έως €180.000 ετησίως)",ru:"Валовой доход (до €180 000 в год)"},
   rEr:{en:"Employer",el:"Εργοδότης",ru:"Работодатель"},
-  rErBase:{en:"Gross earnings (no cap)",el:"Μικτές αποδοχές (χωρίς ανώτατο όριο)",ru:"Валовой доход (без потолка)"},
+  rErBase:{en:"Gross earnings (up to €180,000 a year)",el:"Μικτές αποδοχές (έως €180.000 ετησίως)",ru:"Валовой доход (до €180 000 в год)"},
   rSelf:{en:"Self-employed",el:"Αυτοεργοδοτούμενος",ru:"Самозанятый"},
-  rSelfBase:{en:"Income (no cap)",el:"Εισόδημα (χωρίς ανώτατο όριο)",ru:"Доход (без потолка)"},
+  rSelfBase:{en:"Income (up to €180,000 a year)",el:"Εισόδημα (έως €180.000 ετησίως)",ru:"Доход (до €180 000 в год)"},
   rPen:{en:"Pensioner",el:"Συνταξιούχος",ru:"Пенсионер"},
   rPenBase:{en:"Pension income",el:"Συνταξιοδοτικό εισόδημα",ru:"Пенсионный доход"},
   rIncome:{en:"Income earners (rent, dividends, interest)",el:"Εισοδηματίες (ενοίκια, μερίσματα, τόκοι)",ru:"Получатели доходов (аренда, дивиденды, проценты)"},
   rIncBase:{en:"Relevant income",el:"Σχετικό εισόδημα",ru:"Соответствующий доход"},
   rState:{en:"State",el:"Κράτος",ru:"Государство"},
   rStateBase:{en:"Emoluments of employees",el:"Απολαβές εργαζομένων",ru:"Вознаграждения работников"},
-  prates:{en:"Unlike Social Insurance, GESY contributions have <strong>no earnings cap</strong> — they are charged on your entire gross income. For an employee earning €3,000 per month, the GESY deduction is €79.50 per month. Your employer pays an additional €87 on top. These contributions are deducted automatically through payroll.",el:"Σε αντίθεση με τις Κοιν. Ασφαλίσεις, οι εισφορές ΓεΣΥ δεν έχουν <strong>ανώτατο όριο αποδοχών</strong> — χρεώνονται στο σύνολο του μικτού σας εισοδήματος. Για εργαζόμενο με €3.000 τον μήνα, η κράτηση ΓεΣΥ είναι €79,50 τον μήνα. Ο εργοδότης πληρώνει επιπλέον €87. Οι εισφορές αυτές παρακρατούνται αυτόματα μέσω μισθοδοσίας.",ru:"В отличие от соц. страхования, взносы ГеСИ <strong>не имеют потолка дохода</strong> — они начисляются на весь ваш валовой доход. Для работника с зарплатой €3 000 в месяц удержание ГеСИ составляет €79,50 в месяц. Работодатель дополнительно платит €87. Эти взносы удерживаются автоматически через расчётный лист."},
+  prates:{en:"Unlike Social Insurance, GESY contributions are capped only at <strong>€180,000 a year</strong> — below that they are charged on your entire gross income. For an employee earning €3,000 per month, the GESY deduction is €79.50 per month. Your employer pays an additional €87 on top. These contributions are deducted automatically through payroll.",el:"Σε αντίθεση με τις Κοιν. Ασφαλίσεις, οι εισφορές ΓεΣΥ έχουν ανώτατο όριο μόνο τις <strong>€180.000 ετησίως</strong> — κάτω από αυτό χρεώνονται στο σύνολο του μικτού σας εισοδήματος. Για εργαζόμενο με €3.000 τον μήνα, η κράτηση ΓεΣΥ είναι €79,50 τον μήνα. Ο εργοδότης πληρώνει επιπλέον €87. Οι εισφορές αυτές παρακρατούνται αυτόματα μέσω μισθοδοσίας.",ru:"В отличие от соц. страхования, взносы ГеСИ ограничены только потолком <strong>€180 000 в год</strong> — ниже него они начисляются на весь ваш валовой доход. Для работника с зарплатой €3 000 в месяц удержание ГеСИ составляет €79,50 в месяц. Работодатель дополнительно платит €87. Эти взносы удерживаются автоматически через расчётный лист."},
   h2covers:{en:"What GESY covers",el:"Τι καλύπτει το ΓεΣΥ",ru:"Что покрывает ГеСИ"},
   pcovers:{en:"The package is comprehensive and includes:",el:"Το πακέτο είναι ολοκληρωμένο και περιλαμβάνει:",ru:"Пакет услуг комплексный и включает:"},
   lc1:{en:"<strong>General practitioner (GP) visits</strong> — unlimited, free. You register with a personal doctor of your choice.",el:"<strong>Επισκέψεις γενικού ιατρού (ΓΙ)</strong> — απεριόριστες, δωρεάν. Εγγράφεστε στον προσωπικό ιατρό της επιλογής σας.",ru:"<strong>Посещения терапевта (ВОП)</strong> — без ограничений, бесплатно. Вы регистрируетесь у личного врача по выбору."},
