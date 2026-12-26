@@ -17,3 +17,10 @@ Supports 12 / 13 / 14 salaries and an optional employer-cost breakdown.
 
 - Pure `index.html`, no build step, no backend. Deploy to any static host (Cloudflare Pages).
 - **Estimate only — not tax advice.** Rates change yearly; verify constants at the top of the script each January against the Cyprus Tax Department. All rate constants (`BANDS`, `SI_RATE`, `SI_CAP`, `GESY_RATE`, `GESY_CAP`) are grouped for easy annual updates.
+
+## Pre-deploy check
+
+`node scripts/check-rates.mjs` reads the rates, caps and bands from the
+calculator in `index.html` and fails if page text contradicts them (EN/EL/RU).
+Figures labelled with another year are allowed. It runs in `deploy.yml` before
+every deployment.
