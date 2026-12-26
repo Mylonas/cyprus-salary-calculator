@@ -25,6 +25,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check page figures against the calculator
+        run: node scripts/check-rates.mjs
+
       - name: Stage deployable files
         run: |
           mkdir -p _site
